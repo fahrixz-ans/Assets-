@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene title="1000357990" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#FF000000" totalTime="5000" fps="60" amver="41200">
+  <group id="1" label="Emblem" startTime="0" endTime="5000" fillType="none" blending="normal">
+    <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+    <property name="opacity" type="float" value="1" />
+    <shape id="3" label="Middle F Stem" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 2.25 2.25 L 1077.75 2.25 L 1077.75 1077.75 L 2.25 1077.75 C 2.25 1077.75 1.5 52.5 1.5 4.5 C 1.5 3.84 2.25 2.25 2.25 2.25 Z M 493.5 312.75 C 487.65 314.94 477.76 316.88 472.5 320.25 C 464.1 325.63 451.68 335.66 445.5 343.5 C 426.53 367.57 383.25 433.5 383.25 433.5 L 386.25 444 C 386.25 444 436.6 405.33 457.5 392.25 C 464.31 387.99 476.47 382.79 484.5 382.5 C 532.47 380.79 703.54 383.73 751.5 381.75 C 758.92 381.44 769.76 375.21 775.5 370.5 C 793.3 355.91 834.75 313.5 834.75 313.5 C 834.75 313.5 544.5 311.36 496.5 311.25 C 495.56 311.25 494.38 312.42 493.5 312.75 Z M 478.5 435.75 C 466.73 441.83 446.8 449.17 436.5 457.5 C 422.29 468.99 402.39 490.29 392.25 505.5 C 386.91 513.52 384.03 528.99 382.5 538.5 C 378.13 565.63 371.25 636 371.25 636 C 371.25 636 435.76 581.12 457.5 556.5 C 464.78 548.25 468 530.17 473.25 520.5 C 474.81 517.63 478.82 514.12 481.5 512.25 C 483.74 510.69 487.77 508.57 490.5 508.5 C 538.49 507.32 616.59 510.7 664.5 507.75 C 671.16 507.34 680.45 500.86 685.5 496.5 C 703.92 480.57 747.75 435.75 747.75 435.75 C 747.75 435.75 529.5 434.25 481.5 434.25 C 480.56 434.25 479.33 435.32 478.5 435.75 Z M 500.25 544.5 C 481.03 571.09 432 639.75 432 639.75 C 432 639.75 472.07 641.57 487.5 639.75 C 493.85 639 503.23 634.37 508.5 630.75 C 514.13 626.88 522.19 619.33 525.75 613.5 C 529.94 606.64 534.04 594.4 535.5 586.5 C 537.64 574.91 538.5 544.5 538.5 544.5 L 502.5 542.25 C 502.5 542.25 500.77 543.78 500.25 544.5 Z M 193.5 730.5 C 193.5 740.37 194.25 765.75 194.25 765.75 L 201.75 765.75 L 208.5 752.25 L 231.75 750.75 L 231.75 746.25 L 208.5 745.5 L 203.25 739.5 L 234.75 735.75 L 234.75 728.25 L 194.25 728.25 C 194.25 728.25 193.5 729.84 193.5 730.5 Z M 278.25 730.5 C 272.39 740.26 258 765.75 258 765.75 L 268.5 763.5 L 283.5 741 L 298.5 763.5 L 309 765.75 L 288.75 730.5 L 280.5 728.25 C 280.5 728.25 278.71 729.74 278.25 730.5 Z M 335.25 730.5 L 335.25 765.75 L 342.75 765.75 L 346.5 744 C 346.5 744 365.24 760.65 373.5 765.75 C 375.47 766.96 381.75 765.75 381.75 765.75 L 381.75 728.25 L 374.25 728.25 L 370.5 750 C 370.5 750 351.61 733.59 343.5 728.25 C 342.1 727.33 337.5 728.25 337.5 728.25 L 335.25 730.5 Z M 409.5 730.5 L 423.75 736.5 L 424.5 763.5 L 432.75 765.75 L 434.25 739.5 L 450.75 732.75 L 450.75 728.25 L 410.25 728.25 L 409.5 730.5 Z M 475.5 730.5 C 475.5 740.37 476.25 765.75 476.25 765.75 L 483.75 765.75 L 485.25 739.5 L 493.5 733.5 L 508.5 737.25 L 510.75 742.5 L 505.5 747.75 L 493.5 747.75 L 491.25 753.75 C 491.25 753.75 503.18 763.24 508.5 765.75 C 510.59 766.73 516.75 765.75 516.75 765.75 L 510 754.5 L 519.75 745.5 L 516.75 731.25 L 476.25 728.25 C 476.25 728.25 475.5 729.84 475.5 730.5 Z M 563.25 730.5 C 557.39 740.26 543 765.75 543 765.75 L 553.5 763.5 L 568.5 741 L 586.5 765.75 L 594 765.75 L 574.5 730.5 L 565.5 728.25 C 565.5 728.25 563.71 729.74 563.25 730.5 Z M 646.5 733.5 L 646.5 745.5 L 664.5 757.5 L 661.5 762.75 L 644.25 762.75 C 644.25 762.75 654.37 766.5 658.5 766.5 C 661.23 766.5 667.5 762.75 667.5 762.75 L 666.75 749.25 L 649.5 739.5 L 652.5 734.25 L 666.75 733.5 L 649.5 731.25 L 646.5 733.5 Z M 695.25 732.75 L 705.75 736.5 L 706.5 763.5 L 711.75 765.75 L 713.25 736.5 L 723.75 731.25 L 695.25 731.25 L 695.25 732.75 Z M 754.5 733.5 C 752.61 735.86 749.15 739.54 748.5 742.5 C 747.6 746.61 749.25 757.5 749.25 757.5 L 763.5 766.5 L 775.5 762.75 L 781.5 751.5 C 781.5 751.5 779.51 740.46 777.75 736.5 C 776.91 734.6 772.5 731.25 772.5 731.25 C 772.5 731.25 761.67 730.73 757.5 731.25 C 756.46 731.38 755.16 732.68 754.5 733.5 Z M 808.5 733.5 C 808.5 742.53 809.25 765.75 809.25 765.75 L 813.75 765.75 L 815.25 754.5 L 820.5 752.25 L 837 765.75 L 828 751.5 L 832.5 742.5 L 829.5 733.5 L 809.25 731.25 C 809.25 731.25 808.5 732.84 808.5 733.5 Z M 865.5 733.5 C 865.5 742.53 866.25 765.75 866.25 765.75 L 888.75 765.75 L 869.25 760.5 L 871.5 749.25 L 885.75 746.25 L 871.5 744.75 L 868.5 739.5 L 871.5 734.25 L 888.75 731.25 L 866.25 731.25 C 866.25 731.25 865.5 732.84 865.5 733.5 Z" fillRule="evenodd" />
+      <fillColor value="#FF000000" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="4" label="Middle F Stem" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 484.5 437.25 C 532.5 436.97 741 437.25 741 437.25 C 741 437.25 699.98 481.08 682.5 496.5 C 678.34 500.17 670.04 504.49 664.5 504.75 C 616.55 507 538.49 504.32 490.5 505.5 C 487.77 505.57 483.69 507.63 481.5 509.25 C 477.92 511.9 472.46 516.63 470.25 520.5 C 464.79 530.05 461.67 548.16 454.5 556.5 C 434.16 580.15 373.5 633 373.5 633 C 373.5 633 380.87 562.61 385.5 535.5 C 386.99 526.79 389.84 512.49 395.25 505.5 C 408.97 487.77 434.52 462.97 452.25 449.25 C 459.13 443.92 473.34 441.78 481.5 438.75 C 482.38 438.42 483.56 437.26 484.5 437.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="5" label="Upper F Wing" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 496.5 314.25 C 544.5 314.25 828.75 315.75 828.75 315.75 C 828.75 315.75 783.21 360.66 763.5 375.75 C 759.41 378.88 750.65 379.43 745.5 379.5 C 697.5 380.15 532.47 377.88 484.5 379.5 C 476.47 379.77 464.35 385.04 457.5 389.25 C 437.49 401.54 389.25 438 389.25 438 C 389.25 438 388.13 432.28 389.25 430.5 C 404.91 405.53 430.95 367.18 448.5 343.5 C 452.66 337.89 460.56 329.91 466.5 326.25 C 473.4 321.99 485.97 318.76 493.5 315.75 C 494.37 315.4 495.56 314.25 496.5 314.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="6" label="Lower F Base" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 503.25 546 L 534.75 547.5 C 534.75 547.5 534.61 577.91 532.5 589.5 C 531.2 596.64 527.57 608.08 522.75 613.5 C 515.35 621.82 501.22 633.76 490.5 636.75 C 476.75 640.59 439.5 636.75 439.5 636.75 C 439.5 636.75 438.92 630.4 440.25 628.5 C 456.54 605.14 484.47 570.13 501.75 547.5 C 502.11 547.03 503.25 546 503.25 546 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="16" label="Upper F Wing" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 510 310.5 L 834 310.5 C 834 310.5 559.5 310.5 511.5 310.5 C 511.08 310.5 510 310.5 510 310.5 Z" fillRule="evenodd" />
+      <fillColor value="#FFC3C3C3" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="17" label="Upper F Wing" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 501 382.5 L 750 382.5 C 750 382.5 550.5 382.5 502.5 382.5 C 502.08 382.5 501 382.5 501 382.5 Z" fillRule="evenodd" />
+      <fillColor value="#FF1B1B1B" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="18" label="Upper F Wing" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 492 433.5 L 729 433.5 C 729 433.5 541.5 433.5 493.5 433.5 C 493.08 433.5 492 433.5 492 433.5 Z" fillRule="evenodd" />
+      <fillColor value="#FF454545" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="19" label="Middle F Stem" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 495 508.5 L 537 508.5 C 537 508.5 507.84 508.5 496.5 508.5 C 496.08 508.5 495 508.5 495 508.5 Z" fillRule="evenodd" />
+      <fillColor value="#FF919292" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="20" label="Middle F Stem" parent="1" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 549 508.5 L 654 508.5 C 654 508.5 579.48 508.5 550.5 508.5 C 550.08 508.5 549 508.5 549 508.5 Z" fillRule="evenodd" />
+      <fillColor value="#FF919292" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+  </group>
+  <group id="2" label="Canvas" startTime="0" endTime="5000" fillType="none" blending="normal">
+    <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+    <property name="opacity" type="float" value="1" />
+    <shape id="7" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 338.25 731.25 L 346.5 731.25 L 370.5 753 L 376.5 745.5 L 374.25 733.5 L 378.75 731.25 L 378.75 765.75 L 346.5 741 L 343.5 763.5 L 338.25 765.75 C 338.25 765.75 337.5 742.53 337.5 733.5 C 337.5 732.84 338.25 731.25 338.25 731.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="8" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 476.25 731.25 L 514.5 731.25 L 517.5 745.5 L 509.25 757.5 L 516 765.75 L 492 750.75 L 511.5 745.5 L 513.75 739.5 L 505.5 733.5 L 482.25 736.5 L 481.5 763.5 L 476.25 765.75 C 476.25 765.75 475.5 742.53 475.5 733.5 C 475.5 732.84 476.25 731.25 476.25 731.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="9" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 565.5 731.25 L 574.5 733.5 L 591.75 765.75 L 587.25 765.75 L 568.5 738 C 568.5 738 558.04 756.98 552.75 763.5 C 551.5 765.05 546 765.75 546 765.75 C 546 765.75 558.21 742.42 563.25 733.5 C 563.69 732.72 565.5 731.25 565.5 731.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="10" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 280.5 731.25 L 288.75 733.5 L 306.75 765.75 L 302.25 765.75 L 283.5 738 L 264.75 765.75 L 260.25 765.75 C 260.25 765.75 273.02 742.42 278.25 733.5 C 278.7 732.73 280.5 731.25 280.5 731.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="11" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 760.5 737.25 L 771.75 739.5 L 769.5 759.75 L 758.25 757.5 L 754.5 748.5 C 754.5 748.5 756.97 741.91 758.25 739.5 C 758.67 738.71 760.5 737.25 760.5 737.25 Z" fillRule="evenodd" />
+      <fillColor value="#FF000000" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="12" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 197.25 731.25 L 234.75 731.25 C 234.75 731.25 213.5 731.63 205.5 733.5 C 203.19 734.04 199.5 739.5 199.5 739.5 L 202.5 744.75 L 231 747.75 L 202.5 749.25 L 196.5 765.75 C 196.5 765.75 195.55 742.53 195.75 733.5 C 195.77 732.74 197.25 731.25 197.25 731.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="13" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 411 731.25 L 447.75 731.25 L 431.25 736.5 L 429.75 765.75 L 426.75 736.5 C 426.75 736.5 416.41 734.05 412.5 732.75 C 411.94 732.56 411 731.25 411 731.25 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="14" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 868.5 738 L 869.25 745.5 L 879 748.5 L 869.25 751.5 L 869.25 760.5 L 882 763.5 L 869.25 762.75 C 869.25 762.75 868.7 746.01 868.5 739.5 C 868.49 739.08 868.5 738 868.5 738 Z" fillRule="evenodd" />
+      <fillColor value="#FFFDFDFD" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="15" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 818.25 737.25 L 825.75 742.5 L 818.25 744.75 C 818.25 744.75 817.5 740.98 817.5 739.5 C 817.5 738.84 818.25 737.25 818.25 737.25 Z" fillRule="evenodd" />
+      <fillColor value="#FF000000" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+    <shape id="21" label="Background" parent="2" startTime="0" endTime="5000" s=".path" fillType="color" blending="normal">
+      <pathData d="M 411 727.5 L 447 727.5 C 447 727.5 422.16 727.5 412.5 727.5 C 412.08 727.5 411 727.5 411 727.5 Z" fillRule="evenodd" />
+      <fillColor value="#FF737373" />
+      <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </shape>
+  </group>
+  <group id="1795535102951" label="Typography" startTime="0" endTime="5000" fillType="none" blending="normal">
+    <transform><location value="540,540,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+    <property name="opacity" type="float" value="1" />
+    <text id="22" label="Text: FANTRA" parent="1795535102951" startTime="0" endTime="5000" font="Plus Jakarta Sans" size="35" align="left" wrapWidth="864">
+      <content>FANTRA</content>
+      <fillColor value="#FFFFFFFF" />
+      <transform><location value="191.16,766.8,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </text>
+    <text id="23" label="Text: STORE" parent="1795535102951" startTime="0" endTime="5000" font="Plus Jakarta Sans" size="33" align="left" wrapWidth="864">
+      <content>STORE</content>
+      <fillColor value="#FFFFFFFF" />
+      <transform><location value="641.52,766.8,0.0" /><pivot value="0,0" /><rotation value="0" /><scale value="1,1" /></transform>
+      <property name="opacity" type="float" value="1" />
+    </text>
+  </group>
+</scene>

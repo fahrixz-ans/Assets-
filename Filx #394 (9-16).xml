@@ -1,0 +1,1904 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2026-11-16 07:40 PM
+5.0.273.1028425 (1028425)
+2d5c0f8 (20 Mei 2026 04.16.19)
+-->
+<scene title="Filx #394 (9:16)" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="14149" fps="60" modifiedTime="1794832856222" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="am:4EAC9801985BDF1DEF80AFD78ED896B97B87AF27.mp4" filename="Snaptik.app_7273362538077621509.mp4" title="Snaptik.app_7273362538077621509.mp4" type="video/mp4" duration="28445000" size="0" fps="60" sig="4EAC9801985BDF1DEF80AFD78ED896B97B87AF27" orientation="0" infoUpdated="1794832793704" width="576" height="576" />
+  <bookmark t="6325" />
+  <bookmark t="6775" />
+  <bookmark t="6991" />
+  <bookmark t="7358" />
+  <bookmark t="7575" />
+  <bookmark t="8491" />
+  <bookmark t="8041" />
+  <bookmark t="8708" />
+  <bookmark t="9075" />
+  <bookmark t="9291" />
+  <bookmark t="9758" />
+  <bookmark t="10191" />
+  <bookmark t="10408" />
+  <bookmark t="10791" />
+  <bookmark t="11008" />
+  <bookmark t="11508" />
+  <bookmark t="11975" />
+  <bookmark t="12591" />
+  <bookmark t="12808" />
+  <bookmark t="12191" />
+  <bookmark t="14141" />
+  <bookmark t="8" />
+  <bookmark t="13191" />
+  <audio id="9971397248048" startTime="0" endTime="14149" src="content://media/external/video/media/1001173183" outTime="14134" mediaFillMode="fill" />
+  <shape id="9971397248049" startTime="0" endTime="6332" fillType="media" fillImage="content://media/external/images/media/1001173316" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="0.206570" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.000000" v="1.463021,1.463021" />
+      </scale>
+      <opacity>
+        <kf t="0.206570" v="1.000000" e="cubicBezier 0.42 0.0 1.0 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </opacity>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="false">
+      <property name="freq" type="float" value="1.000000" />
+      <property name="a1" type="float" value="-0.300000" />
+      <property name="a2" type="float" value="0.300000" />
+      <property name="phase" type="float" value="0.500000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float" value="90.000000" />
+      <property name="freq" type="float" value="1.920000" />
+      <property name="mag" type="float" value="3.000000" />
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="direction" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float" value="0.000000" />
+      <property name="freq" type="float" value="2.200000" />
+      <property name="mag" type="float" value="3.000000" />
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="direction" type="int" value="0" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248051" startTime="5533" endTime="6332" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="0.991239" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="0.000000" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="1.261577" v="1.000000,1.000000" />
+        <kf t="1.699625" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="2.430538" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="2.847309" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="2.055069" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="3.973717" v="1.000000,1.000000" />
+        <kf t="4.703379" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="4.433041" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="5.296621" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.365457" v="0.000000" />
+        <kf t="1.000000" v="1.000000" e="cubicBezier 0.8239336 0.0 1.0 1.0" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248254" startTime="6316" endTime="6782" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="0.019313" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-1.680257" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="0.482833" v="1.000000,1.000000" />
+        <kf t="1.233905" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="2.487124" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="3.201717" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="1.843348" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="5.133047" v="1.000000,1.000000" />
+        <kf t="6.384120" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="5.920601" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="7.401288" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.118940264 1.0" />
+        <kf t="0.000000" v="1.000000" e="cubicBezier 0.8239336 0.0 1.0 1.0" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-79.000000" />
+      </property>
+      <property name="freq" type="float" value="0.370000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="110.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float" value="45.000000" />
+      <property name="freq" type="float" value="5.000000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.17356722 1.0" />
+        <kf t="0.000000" v="170.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248255" startTime="6766" endTime="6999" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-1.892704" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-5.291845" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-0.965665" v="1.000000,1.000000" />
+        <kf t="0.536480" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="3.042918" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="4.472103" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="1.755365" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="8.334762" v="1.000000,1.000000" />
+        <kf t="10.836909" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="9.909871" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="12.871244" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-79.000000" />
+      </property>
+      <property name="freq" type="float" value="0.370000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="110.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248256" startTime="6983" endTime="7365" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-1.722513" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-3.795811" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-1.157068" v="1.000000,1.000000" />
+        <kf t="-0.240838" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="1.287958" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="2.159686" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.502618" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="4.515705" v="1.000000,1.000000" />
+        <kf t="6.041884" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="5.476439" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="7.282722" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-79.000000" />
+      </property>
+      <property name="freq" type="float" value="0.370000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="110.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248257" startTime="7350" endTime="7582" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-4.418104" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-7.831897" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-3.487069" v="1.000000,1.000000" />
+        <kf t="-1.978449" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.538793" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="1.974138" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-0.754310" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="5.853446" v="1.000000,1.000000" />
+        <kf t="8.366379" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="7.435345" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="10.409482" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-79.000000" />
+      </property>
+      <property name="freq" type="float" value="0.370000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="110.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248258" startTime="7566" endTime="8049" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-2.569358" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-4.209110" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-2.122153" v="1.000000,1.000000" />
+        <kf t="-1.397516" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-0.188406" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.501035" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-0.809524" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="2.364388" v="1.000000,1.000000" />
+        <kf t="3.571428" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="3.124223" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="4.552794" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-79.000000" />
+      </property>
+      <property name="freq" type="float" value="0.370000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="110.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248259" startTime="8033" endTime="8499" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-3.665236" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-5.364807" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-3.201717" v="1.000000,1.000000" />
+        <kf t="-2.450644" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-1.197425" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-0.482833" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-1.841202" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="1.448496" v="1.000000,1.000000" />
+        <kf t="2.699570" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="2.236051" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="3.716737" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-90.000000" />
+      </property>
+      <property name="freq" type="float" value="0.400000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="90.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.7941176 0.58 1.0" />
+        <kf t="0.000000" v="0.350000" />
+      </property>
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.580000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="5.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="2.000000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.526559" v="0.000000" />
+        <kf t="0.000000" v="-180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.526559" v="0.440000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+        <kf t="0.000000" v="1.500000" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="0.526559" v="180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.circularripple2" locallyApplied="true">
+      <property name="frequency" type="float">
+        <kf t="0.000000" v="8.500000" />
+        <kf t="0.526559" v="1.560000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.025000" />
+        <kf t="0.526559" v="0.005000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="radius" type="float" value="0.800000" />
+      <property name="feather" type="float" value="0.100000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float" value="45.000000" />
+      <property name="freq" type="float" value="5.000000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.17356722 1.0" />
+        <kf t="0.000000" v="170.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248260" startTime="8483" endTime="8715" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-9.301724" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-12.715518" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-8.370689" v="-1.000000,1.000000" />
+        <kf t="-6.862070" v="-1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-4.344828" v="-1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-2.909483" v="-1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-5.637931" v="-1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.969824" v="-1.000000,1.000000" />
+        <kf t="3.482758" v="-1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="2.551724" v="-1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="5.525860" v="-1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-90.000000" />
+      </property>
+      <property name="freq" type="float" value="0.400000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="90.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.7941176 0.58 1.0" />
+        <kf t="0.000000" v="0.350000" />
+      </property>
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.580000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="5.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="2.000000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.526559" v="0.000000" />
+        <kf t="0.000000" v="-180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.526559" v="0.440000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+        <kf t="0.000000" v="1.500000" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="0.526559" v="180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.circularripple2" locallyApplied="true">
+      <property name="frequency" type="float">
+        <kf t="0.000000" v="8.500000" />
+        <kf t="0.526559" v="1.560000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.025000" />
+        <kf t="0.526559" v="0.005000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="radius" type="float" value="0.800000" />
+      <property name="feather" type="float" value="0.100000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248261" startTime="8700" endTime="9082" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-6.217277" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-8.290576" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-5.651832" v="1.000000,1.000000" />
+        <kf t="-4.735602" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-3.206806" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-2.335078" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-3.992146" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.020940" v="1.000000,1.000000" />
+        <kf t="1.547120" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="0.981675" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="2.787957" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-90.000000" />
+      </property>
+      <property name="freq" type="float" value="0.400000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="90.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.7941176 0.58 1.0" />
+        <kf t="0.000000" v="0.350000" />
+      </property>
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.580000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="5.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="2.000000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.526559" v="0.000000" />
+        <kf t="0.000000" v="-180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.526559" v="0.440000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+        <kf t="0.000000" v="1.500000" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="0.526559" v="180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.circularripple2" locallyApplied="true">
+      <property name="frequency" type="float">
+        <kf t="0.000000" v="8.500000" />
+        <kf t="0.526559" v="1.560000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.025000" />
+        <kf t="0.526559" v="0.005000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="radius" type="float" value="0.800000" />
+      <property name="feather" type="float" value="0.100000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248263" startTime="9066" endTime="9299" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-11.763947" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-15.163092" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-10.836910" v="-1.000000,1.000000" />
+        <kf t="-9.334764" v="-1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-6.828327" v="-1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-5.399142" v="-1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-8.115879" v="-1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-1.536484" v="-1.000000,1.000000" />
+        <kf t="0.965664" v="-1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="0.038626" v="-1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="2.999998" v="-1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-90.000000" />
+      </property>
+      <property name="freq" type="float" value="0.400000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="90.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.7941176 0.58 1.0" />
+        <kf t="0.000000" v="0.350000" />
+      </property>
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.580000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="5.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="2.000000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.526559" v="0.000000" />
+        <kf t="0.000000" v="-180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.526559" v="0.440000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+        <kf t="0.000000" v="1.500000" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="0.526559" v="180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.circularripple2" locallyApplied="true">
+      <property name="frequency" type="float">
+        <kf t="0.000000" v="8.500000" />
+        <kf t="0.526559" v="1.560000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.025000" />
+        <kf t="0.526559" v="0.005000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="radius" type="float" value="0.800000" />
+      <property name="feather" type="float" value="0.100000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248262" startTime="9283" endTime="9765" fillType="media" fillImage="content://media/external/images/media/1001173323" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location>
+        <kf t="-6.136929" v="540.000000,960.000000,0.000000" e="cubicBezier 0.61492145 0.20936927 0.34515482 2.0887203" />
+        <kf t="-7.780083" v="-540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="-5.688797" v="1.000000,1.000000" />
+        <kf t="-4.962656" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-3.751038" v="1.226042,1.226042" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-3.060166" v="1.000000,1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-4.373444" v="1.550000,1.550000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-1.192948" v="1.000000,1.000000" />
+        <kf t="0.016597" v="1.000000,1.000000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+        <kf t="-0.431535" v="1.250000,1.250000" e="cubicBezier 0.40264934 -1.1109003 0.71242476 -0.5480895" />
+        <kf t="0.999999" v="1.250000,1.250000" e="cubicBezier 0.4 -1.11 0.71 -0.55" />
+      </scale>
+    </transform>
+    <effect id="com.alightcreative.effects.fade" locallyApplied="true">
+      <property name="inTime" type="float" value="0.000000" />
+      <property name="outTime" type="float" value="0.300000" />
+    </effect>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0" />
+      <property name="angle" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="1.000000" v="-90.000000" />
+      </property>
+      <property name="freq" type="float" value="0.400000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="90.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.7941176 0.58 1.0" />
+        <kf t="0.000000" v="0.350000" />
+      </property>
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.580000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="5.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="2.000000" />
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.526559" v="0.000000" />
+        <kf t="0.000000" v="-180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.526559" v="0.440000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="a1d" type="float">
+        <kf t="0.526559" v="90.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="m1" type="float" value="20.000000" />
+      <property name="m2" type="float">
+        <kf t="0.526559" v="0.000000" e="cubicBezier 0.0 0.3382353 0.58 1.0" />
+        <kf t="0.000000" v="1.500000" />
+      </property>
+      <property name="a2d" type="float">
+        <kf t="0.000000" v="90.000000" />
+        <kf t="0.526559" v="180.000000" />
+      </property>
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.circularripple2" locallyApplied="true">
+      <property name="frequency" type="float">
+        <kf t="0.000000" v="8.500000" />
+        <kf t="0.526559" v="1.560000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+      </property>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.025000" />
+        <kf t="0.526559" v="0.005000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="radius" type="float" value="0.800000" />
+      <property name="feather" type="float" value="0.100000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248052" startTime="9750" endTime="10199" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="2.801782" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="3.915367" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="5.436525" v="1.402604,1.402604" />
+        <kf t="6.810690" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="6.327394" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="7.681514" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="0.000000" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="4.955457" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="2.801782" v="0.000000" />
+        <kf t="3.915367" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.fade" locallyApplied="true">
+      <property name="inTime" type="float" value="0.400000" />
+      <property name="outTime" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.200000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248264" startTime="10183" endTime="10415" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="3.556035" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="5.711207" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="8.655173" v="1.402604,1.402604" />
+        <kf t="11.314656" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="10.379311" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="13.000000" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-1.866379" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="7.724138" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="3.556035" v="0.000000" />
+        <kf t="5.711207" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.200000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248265" startTime="10400" endTime="10799" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="1.523810" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="2.776942" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="4.488722" v="1.402604,1.402604" />
+        <kf t="6.035088" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="5.491228" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="7.015037" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-1.629073" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="3.947369" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="1.523810" v="0.000000" />
+        <kf t="2.776942" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.200000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248266" startTime="10783" endTime="11015" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="0.969828" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="3.125000" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="6.068967" v="1.402604,1.402604" />
+        <kf t="8.728449" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="7.793104" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="10.413793" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-4.452587" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="5.137932" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="0.969828" v="0.000000" />
+        <kf t="3.125000" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.200000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248267" startTime="11000" endTime="11515" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <pivot value="1.000000,0.000000" />
+      <scale>
+        <kf t="0.015534" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.986408" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="2.312622" v="1.402604,1.402604" />
+        <kf t="3.510680" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="3.089320" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="4.269902" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-2.427184" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="1.893204" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="0.000000" v="45.000000" />
+        <kf t="1.000000" v="-60.000000" />
+      </property>
+      <property name="freq" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="3.500000" />
+      </property>
+      <property name="mag" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="299.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="direction" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="1.000000" v="125.000000" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="freq" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="3.200000" />
+      </property>
+      <property name="mag" type="float">
+        <kf t="1.000000" v="299.000000" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="direction" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="false">
+      <property name="freq" type="float">
+        <kf t="0.000000" v="0.100000" />
+        <kf t="1.000000" v="5.500000" />
+      </property>
+      <property name="a1" type="float">
+        <kf t="1.000000" v="-6.500000" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="6.500000" />
+        <kf t="0.000000" v="0.000000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248268" startTime="11500" endTime="11982" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="-1.020747" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.016598" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="1.433611" v="1.402604,1.402604" />
+        <kf t="2.713693" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="2.263485" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="3.524896" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-3.630705" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="-1.020747" v="0.000000" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="false">
+      <property name="freq" type="float" value="1.190000" />
+      <property name="a1" type="float">
+        <kf t="0.949900" v="0.000000" />
+        <kf t="0.020040" v="-5.000000" />
+        <kf t="0.334669" v="-2.100000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="0.000000" v="3.000000" />
+        <kf t="0.949900" v="0.000000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="1.000000" v="45.000000" />
+        <kf t="0.000000" v="60.000000" />
+      </property>
+      <property name="freq" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.200000" />
+      </property>
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="299.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="direction" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="0.000000" v="125.000000" />
+        <kf t="1.000000" v="90.000000" />
+      </property>
+      <property name="freq" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.500000" />
+      </property>
+      <property name="mag" type="float">
+        <kf t="0.000000" v="299.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="direction" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="false">
+      <property name="freq" type="float">
+        <kf t="1.000000" v="0.100000" />
+        <kf t="0.000000" v="5.500000" />
+      </property>
+      <property name="a1" type="float">
+        <kf t="0.000000" v="-6.500000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="0.000000" v="6.500000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248269" startTime="11966" endTime="12199" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="-4.111587" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="-1.965665" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="0.965666" v="1.402604,1.402604" />
+        <kf t="3.613734" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="2.682403" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="5.291845" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-9.510729" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="0.038628" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="-4.111587" v="0.000000" />
+        <kf t="-1.965665" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.200000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248270" startTime="12183" endTime="12599" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="-2.824519" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="-1.622596" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="0.019231" v="1.402604,1.402604" />
+        <kf t="1.502404" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="0.980769" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="2.442307" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-5.848558" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="-0.499999" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="-2.824519" v="0.000000" />
+        <kf t="-1.622596" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing" locallyApplied="true">
+      <property name="freq" type="float" value="1.130000" />
+      <property name="a1" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="-4.500000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="1.000000" v="0.000000" />
+        <kf t="0.000000" v="3.800000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.200000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248271" startTime="12583" endTime="12815" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="-6.788793" v="-1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="-4.633620" v="-1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="-1.689654" v="-1.402604,1.402604" />
+        <kf t="0.969828" v="-1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="0.034483" v="-1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="2.655172" v="-1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-12.211205" v="-1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="-2.620688" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="-6.788793" v="0.000000" />
+        <kf t="-4.633620" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="mirror" type="bool" value="true" />
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="true">
+      <property name="freq" type="float" value="1.500000" />
+      <property name="a1" type="float">
+        <kf t="0.000000" v="-4.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="0.000000" v="4.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="1.000000" v="45.000000" e="cubicBezier 0.0 0.0 0.3089916 1.0" />
+        <kf t="0.000000" v="-45.000000" />
+      </property>
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.3089916 1.0" />
+        <kf t="0.000000" v="250.000000" />
+      </property>
+      <property name="direction" type="int" value="0" />
+      <property name="freq" type="float" value="2.000000" />
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="1.000000" v="-45.000000" e="cubicBezier 0.6910084 0.0 1.0 1.0" />
+        <kf t="0.018519" v="45.000000" />
+      </property>
+      <property name="freq" type="float" value="3.000000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="250.000000" e="cubicBezier 0.6910084 0.0 1.0 1.0" />
+        <kf t="0.018519" v="0.000000" />
+      </property>
+      <property name="direction" type="int" value="0" />
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248272" startTime="12800" endTime="13199" fillType="media" fillImage="content://media/external/images/media/1001173315" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale>
+        <kf t="-4.491228" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="-3.238095" v="1.402604,1.402604" e="cubicBezier 0.39325553 -1.4249542 0.72416705 -1.4274404" />
+        <kf t="-1.526315" v="1.402604,1.402604" />
+        <kf t="0.020050" v="1.402604,1.402604" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-0.523810" v="1.000000,1.000000" e="cubicBezier 0.4295671 -1.0319779 0.71125054 -0.5062156" />
+        <kf t="1.000000" v="1.000000,1.000000" e="cubicBezier 0.43 -1.03 0.71 -0.51" />
+        <kf t="-7.644110" v="1.431771,1.431771" />
+      </scale>
+      <rotation>
+        <kf t="-2.067668" v="0.000000" e="elastic 0.35333186 1.0 0.0 1.0" />
+        <kf t="-4.491228" v="0.000000" />
+        <kf t="-3.238095" v="-8.780487" e="reverse elastic 0.35333186 1.0 0.0 1.0" />
+      </rotation>
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+      <property name="mirror" type="bool" value="true" />
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="true">
+      <property name="freq" type="float" value="1.500000" />
+      <property name="a1" type="float">
+        <kf t="0.000000" v="-4.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="a2" type="float">
+        <kf t="0.000000" v="4.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="1.000000" v="45.000000" e="cubicBezier 0.0 0.0 0.3089916 1.0" />
+        <kf t="0.000000" v="-45.000000" />
+      </property>
+      <property name="mag" type="float">
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.3089916 1.0" />
+        <kf t="0.000000" v="250.000000" />
+      </property>
+      <property name="direction" type="int" value="0" />
+      <property name="freq" type="float" value="2.000000" />
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="false">
+      <property name="angle" type="float">
+        <kf t="1.000000" v="-45.000000" e="cubicBezier 0.6910084 0.0 1.0 1.0" />
+        <kf t="0.018519" v="45.000000" />
+      </property>
+      <property name="freq" type="float" value="3.000000" />
+      <property name="mag" type="float">
+        <kf t="1.000000" v="250.000000" e="cubicBezier 0.6910084 0.0 1.0 1.0" />
+        <kf t="0.018519" v="0.000000" />
+      </property>
+      <property name="direction" type="int" value="0" />
+      <property name="type" type="int" value="0" />
+      <property name="phase" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,960.000000" />
+  </shape>
+  <shape id="9971397248273" tag="+black" label="FilxEditz" startTime="12916" endTime="14149" fillType="gradient" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale value="12.480000,12.480000" />
+      <rotation>
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="2115.000000" e="cubicBezier 0.0 0.0 0.16555563 1.0" />
+      </rotation>
+      <opacity>
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.089173615 1.0" />
+        <kf t="0.223033" v="1.000000" e="cubicBezier 0.6447495 0.0 1.0 1.0" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffd9f4cf" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248276" tag="+black" label="FilxEditz" startTime="5608" endTime="7240" fillType="color" speed="0.837009" mediaFillMode="stretch" s=".roundrect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <scale value="7.087499,12.600000" />
+    </transform>
+    <fillColor value="#ff94f7fd" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.circularripple2" locallyApplied="false">
+      <property name="frequency" type="float" value="0.610000" />
+      <property name="radius" type="float" value="0.800000" />
+      <property name="strength" type="float">
+        <kf t="0.991948" v="0.001000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.439338" v="0.190000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="-0.000244" v="0.000000" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="feather" type="float" value="0.100000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="exposure" type="float">
+        <kf t="0.991948" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.439338" v="0.500000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="-0.000244" v="0.000000" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.zoomblur3" locallyApplied="false">
+      <property name="strength" type="float">
+        <kf t="0.439338" v="0.650000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.991948" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="-0.000244" v="0.000000" />
+      </property>
+      <property name="adaptive" type="bool" value="true" />
+    </effect>
+    <property name="cornerRadius" type="float" value="0.000000" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248277" tag="+black" label="FilxEditz" startTime="5608" endTime="7540" fillType="color" speed="1.407456" mediaFillMode="stretch" s=".roundrect">
+    <transform>
+      <location value="1774.231445,700.691406,0.000000" />
+      <scale value="4.705953,4.705953" />
+    </transform>
+    <fillColor value="#ffff4444" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.007502" v="0.000000" />
+        <kf t="1.000000" v="2.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.371118" v="1.027668" />
+      </property>
+      <property name="a1d" type="float" value="114.000000" />
+      <property name="m1" type="float" value="10.000000" />
+      <property name="m2" type="float">
+        <kf t="0.007502" v="0.000000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.1711111 1.0" />
+        <kf t="0.371118" v="7.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.007502" v="0.000000" />
+        <kf t="1.000000" v="2.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.371118" v="1.027668" />
+      </property>
+      <property name="a1d" type="float" value="58.500000" />
+      <property name="m1" type="float" value="10.000000" />
+      <property name="m2" type="float">
+        <kf t="0.007502" v="0.000000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.14666665 1.0" />
+        <kf t="0.371118" v="7.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="637.490479,637.490479" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="9971397248274" tag="+black" label="FilxEditz" startTime="7333" endTime="9263" fillType="color" speed="1.200000" mediaFillMode="stretch" s=".roundrect">
+    <transform>
+      <location value="1092.231445,607.691406,0.000000" />
+      <scale value="3.592297,3.592297" />
+    </transform>
+    <fillColor value="#ffff4444" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="2.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.361574" v="1.027668" />
+      </property>
+      <property name="a1d" type="float" value="114.000000" />
+      <property name="m1" type="float" value="10.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.1711111 1.0" />
+        <kf t="0.366487" v="7.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="2.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.366487" v="1.027668" />
+      </property>
+      <property name="a1d" type="float" value="58.500000" />
+      <property name="m1" type="float" value="10.000000" />
+      <property name="m2" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.0 0.14666665 1.0" />
+        <kf t="0.366487" v="7.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="637.490479,637.490479" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="9971397248275" tag="+black" label="FilxEditz" startTime="7633" endTime="8632" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="541.536377,961.536377,0.000000" />
+      <scale value="5.520938,9.815000" />
+    </transform>
+    <fillColor value="#fffb40ad" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.416417" v="2.000000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.5375817 0.2579365 1.0035948" />
+      </property>
+      <property name="a1d" type="float" value="-263.500000" />
+      <property name="m1" type="float" value="126.200005" />
+      <property name="m2" type="float">
+        <kf t="0.416417" v="3.800000" e="cubicBezier 0.42 0.0 1.0 0.094677866" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.95462185 0.58 1.0" />
+        <kf t="0.016016" v="0.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.416417" v="1.980000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.55326796 0.31825396 0.9957516" />
+      </property>
+      <property name="a1d" type="float" value="-90.000000" />
+      <property name="m1" type="float" value="54.600002" />
+      <property name="m2" type="float">
+        <kf t="0.416417" v="3.800000" e="cubicBezier 0.42 0.0 1.0 0.17535013" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.017367 0.58 1.0" />
+        <kf t="0.016016" v="0.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="false">
+      <property name="phase" type="float">
+        <kf t="0.416417" v="1.990000" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.50359476 0.30555555 1.0009804" />
+      </property>
+      <property name="a1d" type="float" value="-90.000000" />
+      <property name="m1" type="float" value="69.200005" />
+      <property name="m2" type="float">
+        <kf t="0.416417" v="3.800000" e="cubicBezier 0.42 0.0 1.0 -0.030812383" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 0.93221295 0.7330054 0.98207283" />
+        <kf t="0.016016" v="0.000000" />
+      </property>
+      <property name="a2d" type="float" value="90.000000" />
+      <property name="damping" type="float" value="0.000000" />
+      <property name="dampingSpace" type="float" value="0.000000" />
+      <property name="dampingOrigin" type="float" value="0.500000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248278" tag="+black" startTime="0" endTime="14149" fillType="media" fillVideo="am:4EAC9801985BDF1DEF80AFD78ED896B97B87AF27.mp4" outTime="11319" speed="0.800000" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,960.000244,0.000000" />
+      <scale value="5.400000,9.600000" />
+    </transform>
+    <effect id="com.alightcreative.effects.lumakey3" locallyApplied="false">
+      <property name="lowThreshold" type="float" value="0.028000" />
+      <property name="highThreshold" type="float" value="1.000000" />
+      <property name="feather" type="float" value="0.050000" />
+      <property name="invert" type="bool" value="false" />
+      <property name="weighted" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.displacemap3" locallyApplied="false">
+      <property name="offs" type="vec2" value="13.000000,0.000000" />
+      <property name="typex" type="int" value="1" />
+      <property name="typey" type="int" value="2" />
+      <property name="edges" type="int" value="1" />
+      <property name="fromctr" type="bool" value="false" />
+      <property name="invert" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248279" tag="+gray" startTime="0" endTime="14149" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.363403,960.135315,0.000000" />
+      <scale value="5.440197,9.665000" />
+    </transform>
+    <fillColor value="#ff7ff2b7" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+      <property name="feather" type="float" value="0.610000" />
+      <property name="lockLuminance" type="bool" value="true" />
+      <property name="newcolor" type="color" value="#ff517396" />
+      <property name="oldcolor" type="color" value="#ff3b7c41" />
+      <property name="threshold" type="float" value="0.280000" />
+      <property name="alpha" type="float" value="1.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248280" tag="+gray" startTime="0" endTime="14149" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.363403,960.135315,0.000000" />
+      <scale value="5.440197,9.665000" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.gradientoverlay2" locallyApplied="false">
+      <property name="color1" type="color" value="#ffffffff" />
+      <property name="color2" type="color" value="#ff000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="0.730000" />
+      <property name="alpha" type="float" value="0.912000" />
+      <property name="gradType" type="int" value="0" />
+      <property name="blendMode" type="int" value="1" />
+      <property name="offset" type="vec2" value="0.000000,200.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="gamma" type="float" value="0.650000" />
+      <property name="exposure" type="float" value="-0.010000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.sharpen" locallyApplied="false">
+      <property name="strength" type="float" value="0.660000" />
+      <property name="radius" type="float" value="1.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="false">
+      <property name="saturation" type="float" value="-0.165000" />
+      <property name="vib" type="float" value="1.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248281" tag="+gray" startTime="0" endTime="14149" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.363403,960.135315,0.000000" />
+      <scale value="5.440197,9.665000" />
+    </transform>
+    <fillColor value="#ff543eb5" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="exposure" type="float" value="0.000000" />
+      <property name="gamma" type="float" value="1.475000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="false">
+      <property name="brightness" type="float" value="-0.050000" />
+      <property name="contrast" type="float" value="0.150000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="9971397248282" tag="+gray" startTime="0" endTime="14149" fillType="gradient" blending="screen" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="540.000000,960.000244,0.000000" />
+      <scale value="5.534999,9.840000" />
+      <opacity value="0.681641" />
+    </transform>
+    <fillColor value="#ff97d074" />
+    <gradient type="linear" startColor="#ff888888" endColor="#ff000000" start="0.483531,0.002110" end="0.480480,0.773685" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+</scene>

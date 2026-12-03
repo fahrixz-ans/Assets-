@@ -1,0 +1,569 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2022-11-25 01:43 PM
+4.0.4 (0575)
+7b4e5c9 (9 Des 2021 12.27.12 PM)
+-->
+<scene title=" Intro Premium #2 • Kazama " width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="14532" fps="30" modifiedTime="1669355006663" amver="575" ffver="105" am="com.alightcreative.motioo/4.0.4" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/audio/media/2483422" filename="mix_2022-11-22_15-02-48.wav" title="mix_2022-11-22_15-02-48.wav" type="audio/x-wav" duration="14480000" size="2780204" infoUpdated="1669354757049" />
+  <audio id="6203445" label="mix_2022-11-22_15-02-48.wav" startTime="0" endTime="14465" src="content://media/external/audio/media/2483422" outTime="14433" />
+  <shape id="6203470" startTime="0" endTime="14532" fillType="color" s=".circle">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <scale value="0.595000,0.595000" />
+      <opacity>
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.163983" v="1.000000" />
+      </opacity>
+    </transform>
+    <effect id="com.alightcreative.effects.repeat.scatter" locallyApplied="true">
+      <property name="count" type="float" value="28.000000" />
+      <property name="radius" type="float" value="1131.000000" />
+      <property name="evolution" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="2.430000" />
+      </property>
+      <property name="scatterSeed" type="float" value="0.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="0.250000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="fillColor" type="color" value="#ff2d1ef6" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="colorAltCopies" type="bool" value="false" />
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="easeIn" type="float" value="0.000000" />
+      <property name="easeOut" type="float" value="0.000000" />
+      <property name="overlap" type="float" value="0.000000" />
+      <property name="shape" type="int" value="0" />
+      <property name="invert" type="bool" value="false" />
+      <property name="randomOrder" type="bool" value="false" />
+      <property name="seed" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.150000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="28.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="6203471" startTime="0" endTime="14532" fillType="color" s=".plus">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <opacity>
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.163983" v="1.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </opacity>
+    </transform>
+    <fillColor value="#00ffffff" />
+    <effect id="com.alightcreative.effects.repeat.scatter" locallyApplied="true">
+      <property name="count" type="float" value="28.000000" />
+      <property name="radius" type="float" value="1131.000000" />
+      <property name="evolution" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="2.430000" />
+      </property>
+      <property name="scatterSeed" type="float" value="0.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="0.250000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="fillColor" type="color" value="#ff2d1ef6" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="colorAltCopies" type="bool" value="false" />
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="easeIn" type="float" value="0.000000" />
+      <property name="easeOut" type="float" value="0.000000" />
+      <property name="overlap" type="float" value="0.000000" />
+      <property name="shape" type="int" value="0" />
+      <property name="invert" type="bool" value="false" />
+      <property name="randomOrder" type="bool" value="false" />
+      <property name="seed" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.150000" />
+    </effect>
+    <path-stroke direction="centered" end-size="1.500000">
+      <size value="14.500000" />
+    </path-stroke>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="32.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="stemSize" type="float" value="50.000000" />
+  </shape>
+  <text id="6203446" label=" Nama YT lu " startTime="1133" endTime="6565" fillType="color" size="28.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="1561" align="center">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.211708" v="1.000000" />
+        <kf t="0.524669" v="0.085000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.549153" v="0.085000" />
+        <kf t="0.972570" v="1.000000" e="cubicBezier 0.42 0.0 0.50459856 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="feather" type="float" value="10.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="20.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <content> Kazama Preset </content>
+  </text>
+  <shape id="6203459" startTime="6100" endTime="6599" fillType="color" s=".circle">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <scale>
+        <kf t="0.000000" v="0.000000,0.000000" />
+        <kf t="1.000000" v="7.025000,7.025000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </scale>
+    </transform>
+    <fillColor value="#00ffffff" />
+    <path-stroke direction="centered" end-size="1.500000">
+      <color value="#ffffffff" />
+      <size>
+        <kf t="0.000000" v="48.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </size>
+    </path-stroke>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="22.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <text id="6203448" startTime="4433" endTime="10466" fillType="color" size="32.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="1254" align="center">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <scale>
+        <kf t="0.229239" v="1.000000,1.000000" />
+        <kf t="0.328692" v="1.000000,1.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.278966" v="0.855662,0.855662" e="cubicBezier 0.49783376 0.0 1.0 1.0" />
+      </scale>
+    </transform>
+    <fillColor value="#ffff4444" />
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.273496" v="1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.472402" v="1.000000" />
+        <kf t="0.665838" v="0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </property>
+      <property name="angle" type="float">
+        <kf t="0.273496" v="0.000000" />
+        <kf t="0.472402" v="90.000000" />
+      </property>
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffff0000" />
+      <size value="24.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <content> Subscribe </content>
+  </text>
+  <shape id="6203458" label="telunjuk " startTime="5100" endTime="6732" fillType="color">
+    <transform>
+      <location>
+        <kf t="0.000000" v="858.158752,1260.238892,0.000000" />
+        <kf t="0.459559" v="960.000000,656.171997,0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </location>
+      <scale>
+        <kf t="0.295956" v="0.333987,0.333987" />
+        <kf t="0.459559" v="0.393109,0.393109" e="cubicBezier 0.42 0.0 1.0 1.0" />
+        <kf t="0.745098" v="0.333987,0.333987" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.622549" v="0.228190,0.228190" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </scale>
+      <rotation value="-74.634155" />
+      <opacity>
+        <kf t="0.622549" v="1.000000" />
+        <kf t="0.990196" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </opacity>
+    </transform>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="28.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <path d="M -16.224659 -240.25056C 33.165726 -222.94827, 50.255047 -199.6625, 35.04342 -170.39328L 437.68994 -169.0166C 451.77292 -167.58612, 484.0948 -160.05772, 480.0 -114.94301C 476.6192 -77.68549, 439.67114 -66.05327, 420.46362 -65.64069L 196.06082 -64.82372L 197.29747 -63.94876C 210.32307 -54.54539, 230.61539 -33.92404, 223.40582 -2.8151917C 215.8764 29.651888, 180.21188 37.169857, 164.53415 39.782833L 166.12898 40.40311L 167.44044 40.95964C 176.63705 45.012802, 203.66724 60.044933, 196.96683 97.33657C 188.58936 143.96863, 137.80867 137.91757, 137.80867 137.91757L 139.23064 138.43323L 140.49333 138.94629C 149.44135 142.73294, 177.214 157.56818, 168.70567 193.15633C 158.7987 234.59576, 120.524506 240.05038, 108.07741 240.1758L -67.061455 240.25056C -86.47203 240.25056, -106.26759 240.22675, -126.833145 240.18951C -130.23685 240.17804, -134.0073 238.96326, -136.99846 237.25568C -170.58867 218.05962, -204.14449 198.77191, -237.53987 179.24348C -242.89871 176.1095, -248.20766 174.5029, -254.26797 174.54489L -257.10077 174.6251C -266.59012 174.83295, -304.73355 174.78087, -331.18484 174.72516L -331.18484 175.10567C -331.1844 189.5772, -342.86694 201.33466, -357.3382 201.42662L -463.9946 202.10448C -472.0493 202.15565, -478.66537 195.86572, -479.1071 187.91052L -479.1305 187.10287L -480.0 -150.4923C -480.01483 -158.77654, -473.33298 -165.51817, -465.0489 -165.57082L -357.86273 -166.25203C -343.55557 -166.34296, -331.79608 -154.98853, -331.38565 -140.68698L -331.1838 -133.65338L -256.86572 -136.08945C -242.85832 -136.59853, -231.90536 -137.0929, -228.01633 -137.54277C -213.46172 -140.93503, -205.92082 -144.1783, -199.15924 -156.38353C -170.50844 -208.13837, -53.417324 -253.27982, -16.224659 -240.25056Z" />
+  </shape>
+  <shape id="6203455" startTime="8433" endTime="9399" fillType="color">
+    <transform>
+      <location>
+        <kf t="0.000000" v="1141.762817,540.000000,0.000000" />
+        <kf t="1.000000" v="1385.871704,540.000000,0.000000" e="cubicBezier 0.0 0.0 0.29055572 1.0" />
+      </location>
+      <scale value="0.245837,0.245837" />
+      <opacity>
+        <kf t="0.000000" v="0.000000" e="cubicBezier 0.42 0.0 1.0 1.0" />
+        <kf t="0.500000" v="1.000000" e="cubicBezier 0.0 0.0 0.268665 1.0" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.587829 0.0 1.0 1.0" />
+      </opacity>
+    </transform>
+    <fillColor value="#ff5eb7d9" />
+    <shadow direction="outside">
+      <color value="#ff17e1e1" />
+      <size value="24.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <path d="M 31.610022 -270.0C 47.0006 -275.0376, 60.499863 -270.9143, 71.4624 -259.20776C 81.627174 -248.3528, 87.09499 -234.8625, 89.64067 -220.55652L 90.60513 -215.04173C 92.8064 -202.1473, 94.59759 -189.07956, 94.59759 -176.11476C 94.59759 -162.9113, 84.52243 -92.36739, 82.20086 -70.26305C 80.07647 -60.026543, 86.29725 -51.47524, 95.57461 -51.546947L 99.68208 -51.395092L 106.812035 -51.183525C 153.98254 -49.960453, 237.54883 -50.89462, 250.61787 -50.35513L 252.41046 -50.253307L 254.10683 -50.10677C 265.12177 -48.98792, 290.4022 -43.099598, 287.19946 -7.81331C 284.55518 21.32752, 255.65642 30.425608, 240.63332 30.748304L 241.57399 31.387306L 242.54123 32.07165C 252.72916 39.42645, 268.6007 55.55536, 262.9618 79.887024C 257.07266 105.281044, 229.17776 111.16118, 216.91553 113.20489L 218.16292 113.69008L 219.18867 114.12537C 226.38177 117.295525, 247.52333 129.05283, 242.28262 158.22037C 235.73021 194.69344, 196.0123 189.96063, 196.0123 189.96063L 197.12448 190.36392L 198.1121 190.7652C 205.11075 193.72691, 226.83304 205.33025, 220.17827 233.16539C 212.42958 265.5771, 182.49352 269.84338, 172.7581 269.94147L 35.773922 270.0C 20.592016 270.0, 5.1089954 269.98135, -10.976271 269.95224C -13.63847 269.94327, -16.587511 268.99313, -18.927034 267.6575C -45.199486 252.64343, -71.44504 237.5576, -97.56512 222.28352C -101.756516 219.8323, -105.908875 218.5757, -110.64894 218.6085L -112.864586 218.67125C -120.28664 218.83383, -150.1204 218.79308, -170.80917 218.74956L -170.80916 219.04712C -170.80879 230.36598, -179.94629 239.56204, -191.26491 239.63397L -274.68582 240.16417C -280.98575 240.20421, -286.1605 235.28453, -286.50598 229.06241L -286.52432 228.4307L -287.19946 -35.61805C -287.21594 -42.097534, -281.98978 -47.37046, -275.5104 -47.411655L -191.67516 -47.944458C -180.4849 -48.015583, -171.28723 -39.13474, -170.96622 -27.948856L -170.80833 -22.447561L -112.680756 -24.352917C -101.724915 -24.751095, -93.15813 -25.13776, -90.116325 -25.489628C -78.732475 -28.14285, -72.8344 -30.679579, -67.54585 -40.225857C -45.13673 -80.70568, -7.6561565 -132.40164, 0.86470014 -161.04688C 1.7141652 -163.90256, 3.1145854 -166.99872, 3.231104 -170.02844C 4.154366 -192.7961, 4.5487742 -215.5817, 5.6512904 -238.34041C 6.4490595 -255.01279, 16.47041 -265.05206, 31.610022 -270.0Z" />
+  </shape>
+  <shape id="6203457" startTime="8433" endTime="9399" fillType="color">
+    <transform>
+      <location>
+        <kf t="1.000000" v="481.460632,539.993347,0.000000" e="cubicBezier 0.0 0.0 0.29055572 1.0" />
+        <kf t="0.000000" v="810.500610,540.000000,0.000000" />
+      </location>
+      <scale value="-0.245837,0.245837" />
+      <opacity>
+        <kf t="0.000000" v="0.000000" e="cubicBezier 0.42 0.0 1.0 1.0" />
+        <kf t="0.500000" v="1.000000" e="cubicBezier 0.0 0.0 0.268665 1.0" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.587829 0.0 1.0 1.0" />
+      </opacity>
+    </transform>
+    <fillColor value="#ff5eb7d9" />
+    <shadow direction="outside">
+      <color value="#ff17e1e1" />
+      <size value="24.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <path d="M 31.610022 -270.0C 47.0006 -275.0376, 60.499863 -270.9143, 71.4624 -259.20776C 81.627174 -248.3528, 87.09499 -234.8625, 89.64067 -220.55652L 90.60513 -215.04173C 92.8064 -202.1473, 94.59759 -189.07956, 94.59759 -176.11476C 94.59759 -162.9113, 84.52243 -92.36739, 82.20086 -70.26305C 80.07647 -60.026543, 86.29725 -51.47524, 95.57461 -51.546947L 99.68208 -51.395092L 106.812035 -51.183525C 153.98254 -49.960453, 237.54883 -50.89462, 250.61787 -50.35513L 252.41046 -50.253307L 254.10683 -50.10677C 265.12177 -48.98792, 290.4022 -43.099598, 287.19946 -7.81331C 284.55518 21.32752, 255.65642 30.425608, 240.63332 30.748304L 241.57399 31.387306L 242.54123 32.07165C 252.72916 39.42645, 268.6007 55.55536, 262.9618 79.887024C 257.07266 105.281044, 229.17776 111.16118, 216.91553 113.20489L 218.16292 113.69008L 219.18867 114.12537C 226.38177 117.295525, 247.52333 129.05283, 242.28262 158.22037C 235.73021 194.69344, 196.0123 189.96063, 196.0123 189.96063L 197.12448 190.36392L 198.1121 190.7652C 205.11075 193.72691, 226.83304 205.33025, 220.17827 233.16539C 212.42958 265.5771, 182.49352 269.84338, 172.7581 269.94147L 35.773922 270.0C 20.592016 270.0, 5.1089954 269.98135, -10.976271 269.95224C -13.63847 269.94327, -16.587511 268.99313, -18.927034 267.6575C -45.199486 252.64343, -71.44504 237.5576, -97.56512 222.28352C -101.756516 219.8323, -105.908875 218.5757, -110.64894 218.6085L -112.864586 218.67125C -120.28664 218.83383, -150.1204 218.79308, -170.80917 218.74956L -170.80916 219.04712C -170.80879 230.36598, -179.94629 239.56204, -191.26491 239.63397L -274.68582 240.16417C -280.98575 240.20421, -286.1605 235.28453, -286.50598 229.06241L -286.52432 228.4307L -287.19946 -35.61805C -287.21594 -42.097534, -281.98978 -47.37046, -275.5104 -47.411655L -191.67516 -47.944458C -180.4849 -48.015583, -171.28723 -39.13474, -170.96622 -27.948856L -170.80833 -22.447561L -112.680756 -24.352917C -101.724915 -24.751095, -93.15813 -25.13776, -90.116325 -25.489628C -78.732475 -28.14285, -72.8344 -30.679579, -67.54585 -40.225857C -45.13673 -80.70568, -7.6561565 -132.40164, 0.86470014 -161.04688C 1.7141652 -163.90256, 3.1145854 -166.99872, 3.231104 -170.02844C 4.154366 -192.7961, 4.5487742 -215.5817, 5.6512904 -238.34041C 6.4490595 -255.01279, 16.47041 -265.05206, 31.610022 -270.0Z" />
+  </shape>
+  <shape id="6203456" startTime="8433" endTime="9399" fillType="color">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <scale>
+        <kf t="0.000000" v="0.245837,0.245837" />
+        <kf t="1.000000" v="1.637760,1.637760" />
+      </scale>
+      <opacity>
+        <kf t="0.000000" v="0.000000" e="cubicBezier 0.42 0.0 1.0 1.0" />
+        <kf t="0.500000" v="1.000000" e="cubicBezier 0.0 0.0 0.268665 1.0" />
+        <kf t="1.000000" v="0.000000" e="cubicBezier 0.587829 0.0 1.0 1.0" />
+      </opacity>
+    </transform>
+    <fillColor value="#ff5eb7d9" />
+    <shadow direction="outside">
+      <color value="#ff17e1e1" />
+      <size value="24.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <path d="M 31.610022 -270.0C 47.0006 -275.0376, 60.499863 -270.9143, 71.4624 -259.20776C 81.627174 -248.3528, 87.09499 -234.8625, 89.64067 -220.55652L 90.60513 -215.04173C 92.8064 -202.1473, 94.59759 -189.07956, 94.59759 -176.11476C 94.59759 -162.9113, 84.52243 -92.36739, 82.20086 -70.26305C 80.07647 -60.026543, 86.29725 -51.47524, 95.57461 -51.546947L 99.68208 -51.395092L 106.812035 -51.183525C 153.98254 -49.960453, 237.54883 -50.89462, 250.61787 -50.35513L 252.41046 -50.253307L 254.10683 -50.10677C 265.12177 -48.98792, 290.4022 -43.099598, 287.19946 -7.81331C 284.55518 21.32752, 255.65642 30.425608, 240.63332 30.748304L 241.57399 31.387306L 242.54123 32.07165C 252.72916 39.42645, 268.6007 55.55536, 262.9618 79.887024C 257.07266 105.281044, 229.17776 111.16118, 216.91553 113.20489L 218.16292 113.69008L 219.18867 114.12537C 226.38177 117.295525, 247.52333 129.05283, 242.28262 158.22037C 235.73021 194.69344, 196.0123 189.96063, 196.0123 189.96063L 197.12448 190.36392L 198.1121 190.7652C 205.11075 193.72691, 226.83304 205.33025, 220.17827 233.16539C 212.42958 265.5771, 182.49352 269.84338, 172.7581 269.94147L 35.773922 270.0C 20.592016 270.0, 5.1089954 269.98135, -10.976271 269.95224C -13.63847 269.94327, -16.587511 268.99313, -18.927034 267.6575C -45.199486 252.64343, -71.44504 237.5576, -97.56512 222.28352C -101.756516 219.8323, -105.908875 218.5757, -110.64894 218.6085L -112.864586 218.67125C -120.28664 218.83383, -150.1204 218.79308, -170.80917 218.74956L -170.80916 219.04712C -170.80879 230.36598, -179.94629 239.56204, -191.26491 239.63397L -274.68582 240.16417C -280.98575 240.20421, -286.1605 235.28453, -286.50598 229.06241L -286.52432 228.4307L -287.19946 -35.61805C -287.21594 -42.097534, -281.98978 -47.37046, -275.5104 -47.411655L -191.67516 -47.944458C -180.4849 -48.015583, -171.28723 -39.13474, -170.96622 -27.948856L -170.80833 -22.447561L -112.680756 -24.352917C -101.724915 -24.751095, -93.15813 -25.13776, -90.116325 -25.489628C -78.732475 -28.14285, -72.8344 -30.679579, -67.54585 -40.225857C -45.13673 -80.70568, -7.6561565 -132.40164, 0.86470014 -161.04688C 1.7141652 -163.90256, 3.1145854 -166.99872, 3.231104 -170.02844C 4.154366 -192.7961, 4.5487742 -215.5817, 5.6512904 -238.34041C 6.4490595 -255.01279, 16.47041 -265.05206, 31.610022 -270.0Z" />
+  </shape>
+  <text id="6203449" startTime="7266" endTime="10099" fillType="color" size="36.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="1033" align="center">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.500177" v="0.000000" e="cubicBezier 0.42 0.0 0.4462232 1.0" />
+        <kf t="0.994352" v="1.000000" e="cubicBezier 0.42 0.0 0.46811402 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="15.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <content> Likee ! </content>
+  </text>
+  <shape id="6203466" startTime="11600" endTime="13632" fillType="color" s=".circle">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <scale>
+        <kf t="0.000000" v="0.000000,0.000000" />
+        <kf t="0.615157" v="7.965000,7.965000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </scale>
+    </transform>
+    <fillColor value="#00ffffff" />
+    <path-stroke direction="centered" end-size="1.500000">
+      <color value="#ffffffff" />
+      <size>
+        <kf t="0.000000" v="52.500000" />
+        <kf t="0.615157" v="0.000000" />
+      </size>
+    </path-stroke>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="23.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <text id="6203464" startTime="10766" endTime="13632" fillType="color" size="18.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="512" align="center">
+    <transform>
+      <location>
+        <kf t="0.000000" v="869.677551,515.991333,0.000000" />
+        <kf t="0.145499" v="869.677551,460.991302,0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </location>
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.145499" v="1.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffe200" />
+      <size value="16.000000" />
+    </shadow>
+    <content> On </content>
+  </text>
+  <text id="6203465" startTime="10766" endTime="13632" fillType="color" size="18.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="512" align="center">
+    <transform>
+      <location>
+        <kf t="0.000000" v="1103.922607,579.442749,0.000000" />
+        <kf t="0.145499" v="1103.922607,622.481323,0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </location>
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.145499" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffff4444" />
+      <size value="22.000000" />
+    </shadow>
+    <content> Off </content>
+  </text>
+  <shape id="6203467" label=" Copy" startTime="9500" endTime="13632" fillType="color" s=".roundrect">
+    <transform>
+      <location>
+        <kf t="0.000000" v="812.825928,542.474365,0.000000" />
+        <kf t="0.407309" v="1010.998657,542.474365,0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </location>
+      <scale value="0.830508,0.830508" />
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.415295" v="0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="feather" type="float" value="10.800000" />
+    </effect>
+    <path-stroke direction="centered" enabled="false" end-size="1.500000">
+      <color value="#ffffffff" />
+      <size value="16.000000" />
+    </path-stroke>
+    <property name="size" type="vec2" value="236.000000,65.000000" />
+    <property name="cornerRadius" type="float" value="55.000000" />
+  </shape>
+  <text id="6203460" startTime="9000" endTime="13632" fillType="color" size="48.000000" font="googlefonts?name=Roboto&amp;weight=400" wrapWidth="512" align="center">
+    <transform>
+      <location>
+        <kf t="0.190630" v="960.000000,540.000000,0.000000" />
+        <kf t="0.500000" v="709.400146,540.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <rotation>
+        <kf t="0.190630" v="180.000000" />
+        <kf t="0.500000" v="0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </rotation>
+    </transform>
+    <fillColor value="#00ffffff" />
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.219344" v="0.000000" e="cubicBezier 0.0 0.0 0.67242754 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffe200" />
+      <size value="24.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <content>&#128276;</content>
+  </text>
+  <shape id="6203463" startTime="11000" endTime="14532" fillType="color" s=".circle">
+    <transform>
+      <location>
+        <kf t="0.165062" v="1138.905029,540.000000,0.000000" />
+        <kf t="0.391563" v="881.500000,542.474365,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <scale>
+        <kf t="0.000000" v="0.000000,0.000000" />
+        <kf t="0.165062" v="0.405000,0.405000" e="cubicBezier 0.0 0.0 0.44622326 1.0" />
+        <kf t="0.570781" v="0.405000,0.405000" />
+        <kf t="0.391563" v="0.405000,0.405000" />
+        <kf t="0.976784" v="12.559999,12.559999" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </scale>
+    </transform>
+    <fillColor value="#ff000000" />
+    <shadow direction="outside" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="6203447" startTime="366" endTime="14465" fillType="color" s=".rect">
+    <transform>
+      <location>
+        <kf t="0.053195" v="960.000000,540.000000,0.000000" />
+        <kf t="0.135967" v="1502.728760,540.000000,0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.244698" v="400.543488,540.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.398397" v="1502.728760,540.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.292007" v="403.174408,540.000000,0.000000" />
+        <kf t="0.490602" v="960.000000,614.984985,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.589900" v="960.000000,450.638550,0.000000" e="cubicBezier 0.42 0.0 0.41581935 1.0" />
+        <kf t="0.693950" v="960.000000,617.467407,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.053195" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="0.589900" v="0.000000" />
+        <kf t="0.693950" v="0.666000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="12.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2">
+      <kf t="0.398397" v="19.000000,100.000000" />
+      <kf t="0.490602" v="489.000000,16.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      <kf t="0.589900" v="489.000000,16.000000" />
+    </property>
+  </shape>
+  <shape id="6203450" startTime="3800" endTime="5132" fillType="color" s=".rect">
+    <transform>
+      <location value="1536.681641,429.418427,0.000000" />
+      <rotation value="39.512196" />
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.562970" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float">
+        <kf t="0.187688" v="1.000000" />
+        <kf t="1.000000" v="-0.104000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="26.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="10.000000,80.000000" />
+  </shape>
+  <shape id="6203451" startTime="3800" endTime="5132" fillType="color" s=".rect">
+    <transform>
+      <location value="1525.451172,617.668274,0.000000" />
+      <rotation value="121.829269" />
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.562970" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float">
+        <kf t="0.187688" v="1.000000" />
+        <kf t="1.000000" v="-0.104000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="26.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="10.000000,80.000000" />
+  </shape>
+  <shape id="6203452" startTime="3800" endTime="5132" fillType="color" s=".rect">
+    <transform>
+      <location value="1558.067383,534.176392,0.000000" />
+      <rotation value="90.000000" />
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="0.562970" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float">
+        <kf t="0.187688" v="1.000000" />
+        <kf t="1.000000" v="-0.104000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffffff" />
+      <size value="26.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <property name="size" type="vec2" value="10.000000,80.000000" />
+  </shape>
+  <text id="6203468" label="Hapus Aja Kalo perlu " startTime="0" endTime="2465" fillType="color" size="32.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="1034" align="center">
+    <transform>
+      <location value="1249.156860,540.000000,0.000000" />
+      <opacity>
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.344828" v="1.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </opacity>
+    </transform>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.344828" v="0.000000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+        <kf t="1.000000" v="0.898000" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </property>
+      <property name="end" type="float" value="1.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="feather" type="float" value="5.800000" />
+    </effect>
+    <shadow direction="outside">
+      <color value="#ffffa100" />
+      <size value="32.000000" />
+      <offset value="0.000000,0.000000" />
+    </shadow>
+    <content> Fahryy </content>
+  </text>
+  <text id="6203469" startTime="13000" endTime="14465" fillType="color" size="32.000000" font="imported?name=Akira Expanded Demo.otf" wrapWidth="955" align="center">
+    <transform>
+      <location value="960.000000,540.000000,0.000000" />
+      <scale>
+        <kf t="0.000000" v="0.000000,0.000000" />
+        <kf t="1.000000" v="1.234555,1.234555" e="cubicBezier 0.0 0.0 0.58 1.0" />
+      </scale>
+      <opacity>
+        <kf t="0.534471" v="1.000000" />
+        <kf t="1.000000" v="0.000000" />
+      </opacity>
+    </transform>
+    <content> Enjoyy !!! </content>
+  </text>
+</scene>
